@@ -27,3 +27,10 @@ Pricing rules implement a common `PricingRule` interface. This allows the system
 
 **Dependency Injection**:
 The `Checkout` class accepts `PricingRule[]` and `PriceProvider` as dependencies. This makes the system highly testable and decoupled from specific implementations (e.g., swapping `MockPriceProvider` for a real API client).
+
+## Extensibility
+The system is designed to be easily extended:
+
+- **Adding Products**: Simply add to the `VALID_PRODUCT_CODES` set in `src/catalog/product-catalog.ts` (and update the schema/types if needed).
+- **Adding Rules**: Create a new class implementing the `PricingRule` interface in `src/pricing/rules/`, and inject it into the `Checkout` constructor.
+- **Adding Providers**: Implement the `PriceProvider` interface (e.g., `OpenSeaProvider`) and pass it to the `Checkout` constructor. No changes to core checkout logic required.
