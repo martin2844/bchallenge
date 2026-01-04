@@ -1,0 +1,26 @@
+{
+  "name": "nft-checkout",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "nft",
+    "checkout",
+    "marketplace"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "NFT Marketplace Checkout System with discount rules",
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.0.0",
+    "typescript": "^5.3.3",
+    "vitest": "^2.0.0",
+    "zod": "^4.3.5"
+  }
+}
